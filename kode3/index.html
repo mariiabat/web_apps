@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №3</title>
+</head>
+<body>
+
+    <h1>Робота з файлами у PHP</h1>
+    <h2>1. Завантаження файлу</h2>
+    <form action="process.php" method="POST" enctype="multipart/form-data">
+        <label>Оберіть зображення:</label>
+        <input type="file" name="myfile" accept=".png,.jpg,.jpeg" required>
+        <br><br>
+        <input type="submit" value="Завантажити файл">
+    </form>
+    <hr>
+    <h2>2. Запис тексту у файл</h2>
+    <form action="text.php" method="POST">
+        <label>Введіть текст:</label>
+        <br><br>
+        <textarea name="usertext" rows="5" cols="40" required></textarea>
+        <br><br>
+        <input type="submit" value="Зберегти текст">
+    </form>
+    <hr>
+    <h2>3. Список завантажених файлів</h2>
+    <a href="list.php">Переглянути список файлів</a>
+
+</body>
+</html>
